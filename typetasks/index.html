@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow — Type-Safe Task Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="header">
+        <h1>TaskFlow</h1>
+        <p class="subtitle">A type-safe task tracker powered by TypeScript</p>
+        <p id="summary" class="summary"></p>
+      </header>
+
+      <section class="addrow" aria-label="Add a new task">
+        <input
+          id="title"
+          type="text"
+          placeholder="What needs to get done?"
+          autocomplete="off"
+        />
+        <select id="status" aria-label="Initial task status">
+          <option value="todo">To Do</option>
+          <option value="in-progress">In Progress</option>
+          <option value="done">Done</option>
+        </select>
+        <button id="add" type="button">Add Task</button>
+      </section>
+
+      <nav id="chips" class="chips" aria-label="Filter tasks by status"></nav>
+
+      <ul id="list" class="task-list"></ul>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
